@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KNOW-I Hero Animation</title>
+  <link rel="icon" type="image/png" href="../logo-kowi.png">
+  <link rel="stylesheet" href="hero.css">
+  <!-- GSAP CDN for smooth transitions & effects -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+  <div class="animation-container">
+    <canvas id="heroCanvas"></canvas>
+    
+    <!-- Floating interactive badges -->
+    <div class="floating-badge badge-left">
+      <span class="badge-icon">🧠</span>
+      <div class="badge-text">
+        <p class="badge-title">Neural Network</p>
+        <p class="badge-status">Forming...</p>
+      </div>
+    </div>
+
+    <div class="floating-badge badge-right">
+      <span class="badge-icon">⚡</span>
+      <div class="badge-text">
+        <p class="badge-title">KNOW-I</p>
+        <p class="badge-status">AI Research</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load modular components -->
+  <script src="particles.js"></script>
+  <script src="brain.js"></script>
+  <script src="circuit.js"></script>
+  <script src="logo.js"></script>
+  <script src="animation.js"></script>
+</body>
+</html>

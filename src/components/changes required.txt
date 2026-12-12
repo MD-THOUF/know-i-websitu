@@ -1,0 +1,78 @@
+Changes required
+1) In upcoming events section remove Bootcamp,competition buttons 
+2) in view past events make an image place holder with description [x]
+3) in Meet our team section remove buttons Technical team,app development team,ai ml team,content team,event team and add Research team, planning team [/]
+4) add the main change is to change- `[x]` Update Team Categories and Roster in `Team.jsx`
+- `[/]` Update Footer Layout and Sections in `Footer.jsx` add one more section Resources which include Find us at SVCE website, Annual Report and one more section name Connect in that club mail id –“know-i@svce.ac.in”
+6) I will provide Team member name irrespective with their teams
+first president 
+	* Adithi Kalyanaraman
+Vice president 
+	* Devananth V
+Director of operations 
+	* Arun Vellayan Srinivasan
+Director of Research
+	* Keerthana G
+Operations Advisor
+	* Madhushree Naga
+Research Advisor 
+	* Kevin Christoper S
+Leads Section 
+
+1) marketing lead
+	Fayaz Ahmed T
+2)Design Lead
+	Navya S
+3) Chief Marketing Officer 
+Safwan Ahamed S
+4) Planning Lead
+ 	Sanjitha Ravishankar
+5) Chief of Strategy
+	Sam Joushua S
+6) Research Lead 
+P Prathana 
+7) Web Lead
+	Dravid E
+8) Secretary
+	Pravan G
+
+
+For team members I will attach each image of their team member for now just need image place holder for president, vice president and leads and given chiefs
+
+for Research team 
+ 
+For Marketing 
+ 
+For  operation Executives
+•	 
+AND Faculty coordinator
+1) Ms. R. K. Kapilavani, Assistant Professor/CSE
+2) Ms. V. Radha, Assistant Professor/CSE
+
+
+IN events section 
+Upcoming events 
+1) Hack ML 24 hour Hackathon 
+2) ANALYTICS SHOWDOWN-5.0
+3) AGENT 101 WORKSHOP
+
+and remove the venu,time,person details in events just name image placeholder and description
+
+in past event section 
+1. INAUGURATION CEREMONY 2025-26  
+Venue : Library Seminar Hall
+ Date : 19th August 2025 
+Time : 9:00 A.M. to 12.00 P.M. 
+ 2. NEURONEXUS 
+Venue: YuniQ,TICELBio-Park,Taramani
+ Date : 11thOctober2025–12thoctober2025
+Time :9:00A.M.(Day1)to3:30P.M.(Day2)
+3.ANALYTICS SHOWDOWN   
+Venue : YuniQ,TICELBio-Park,Taramani
+Date :7 February 2026
+Time :9 am  to 6 pm 
+4. AGENT 101 WORKSHOP 20-02-2026
+Venue: CS Lab 11
+ Date : 20th February 2026
+Time : 9:30 A.M to 02:30 P.M
+give an image placeholder for this events I will upload images later make this changes for now
